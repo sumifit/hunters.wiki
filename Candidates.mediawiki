@@ -1,0 +1,441 @@
+Introdução ntrodução ntrodução ntrodução   
+ Formulário de Login do Candidato 
+ 
+Para efetuar o login como candidato, temos as seguintes opções:  • E-mail / Senha • Redes Sociais o Facebook o Google+ o Linkedin 
+ 
+E-mail / Senha 
+ 
+Para efetuar o Login com o E-mail e Senha, o candidato deverá efetuar seu cadastro previamente clicando na opção “Registre-se Aqui” no rodapé do formulário. Ao clicar nessa opção aparecerá o formulário conforme a imagem abaixo. 
+ 
+Neste formulário, você deverá preencher as informações conforme abaixo: 
+ 
+ 
+ 
+Campos obrigatórios são: 
+ 
+a) Seu nome – Nome completo do candidato b) Seu e-mail – Email do candidato (esse será seu login) c) Sua Senha – Senha do candidato d) Repita sua Senha – Redigir novamente a senha  e) Aceitar os termos e condições de uso selecionando SIM ou NÃO 
+ 
+ 
+ 
+Regras: • Todos os campos são obrigatórios: • Incluir validação de E-mail • O candidato só poderá efetuar o registro após incluir todas as informações e aceitar os termos e condições de uso. • O candidato deverá receber um e-mail com um link para ativação da sua conta na aplicação. 
+ 
+Obs.: Implementar as funções já existentes hoje do layout antigo. 
+ 
+ 
+ 
+Redes Sociais 
+ 
+Para efetuar o Login pelas redes sociais, basta aceitar os termos e condições de uso e escolher uma rede social onde você já tem cadastro, e sendo: 
+ 
+ 
+ 
+Após isso bastar aceitar as permissões necessárias do site e pronto. 
+ 
+Obs.: Implementar as funções já existentes hoje do layout antigo. 
+ 
+Recuperação de Senha 
+ 
+Para recuperar a senha, no formulário de Login, basta clicar em “Esqueceu sua senha? Clique aqui”.  
+ 
+ 
+Após isso aparecerá um formulário para ser informado o e-mail já cadastrado no sistema.  
+ 
+
+ 
+ 
+Regras: • Informe o e-mail já cadastrado no HuntersSUMIFIT e clique em “Recuperar Senha”.  • O sistema deve enviar um e-mail com uma nova senha para o candidato.  • Este e-mail, deve conter o Logotipo da SumIFIT, a nova senha e uma mensagem dizendo para o candidato que é recomendável que ele troque a senha por uma outra de sua preferência.  
+ 
+ 
+ 
+ 
+ 
+    
+ 
+Home Home Home Home   
+ 
+ 
+ 
+ 
+Nesta tela teremos indicadores, como: 
+ 
+• Total de vagas no mês • Total de vagas na semana • Total de vagas no dia • Total de visualizações de perfil do candidato • Total de conclusão do perfil • Total de vagas por cidade, estado e pais (aqui podemos colocar alguma regra tipo google maps) 
+ 
+Obs.: Para os itens acima citados, serão definidos os layouts em tempo de desenvolvimento da aplicação. Esta página poderá ser a última a ser realizada. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    
+ 
+P PP Perfil erfil erfil erfil   
+ 
+ 
+Painel Principal 
+ 
+No painel principal do candidato, temos os seguintes itens: 
+ 
+ 
+Regras: 
+ 
+Consultores que viram seu perfil Quantidade de empresas / headhunters que visualizaram o perfil do candidato. 
+ 
+Vagas no seu perfil Quantidade de vagas “aderente” ao perfil do candidato. Somente vagas em aberto. 
+ 
+Vagas em aberto Quantidade total de vagas em aberto independente do seu perfil 
+ 
+Deseja receber novas propostas de emprego Flag que indica se o candidato está apto a receber proposta de emprego ou não. 
+ 
+Deseja receber propostas de curto prazo Flag que indica proposta de emprego a curto prazo. Iremos considerar “curto prazo” um periodo no máximo 3 meses ou 90 dias. 
+ 
+Aceita propostas para trabalhos Home Office Flag que indica se aceita trabalhos Home Office 
+ 
+Aceita propostas em horarios alternativos Flag que indica se aceita propostas de trabalhos em horarios nao convencionais, como por exemplo, 07h00 as 17h00 ou 08h00 as 18h00. Entendemos como “alternativos” horarios, como por exemplo, 15h00 as 23h00 
+ 
+Disponivel para Viagens Flag que indica se aceita proposta de trabalho que necessitem que se faça viagens. 
+ 
+Você é fumante Flag que indica se é fumante ou não 
+ 
+Deseja receber notificações Newsletter Flag que indica se deseja receber Newslettler da SUMIFIT 
+ 
+ 
+Obs.: Para todos os Flags, vide regra tabela de validações, item 8 – VCheck. 
+ 
+ 
+  
+  
+Regras: 
+Neste painel temos um resumo de informações referentes ao seu perfil, tais como Formação Acadêmica, Localização Atual, Habilidades e o Resumo Profissional. 
+Formação Acadêmica – Mostra sua última formação acadêmica. 
+Localização Atual – Mostra sua localização atual mediante confirmação do candidato. 
+Habilidades – Mostra todas as ferramentas que foram cadastradas. Neste item, as habilidades devem ficar como na imagem ao lado. Contendo a função de tags para cada habilidade. 
+Resumo Profissional – Mostrar o Resumo profissional que foi cadastrado. 
+Cadastro de Candidatos 
+Dados Pessoais 
+ 
+ 
+ 
+Na tabela abaixo, segue o detalhamento de cada campo e sua obrigatoriedade no sistema: 
+ 
+Campo Descrição Obrigatoriedade Validação Nome Nome completo do candidato Sim 1 – VText RG Numero RG do candidato   Sim N/A Digito Digito do RG do candidato Não N/A Data de Expedição Data de expedição do RG do candidato Sim 5 – VDate CPF CPF do candidato Sim 9 – VNumber Nacionalidade Nacionalidade do candidato Não N/A Sexo Flag de indicação do sexo do candidato Sim N/A Nome do Pai Nome do Pai do candidato Não N/A Nome da Mãe Nome da Mãe do candidato Sim 1 – VText Data de Nascimento Data de Nascimento do candidato Sim 5 – VDate, 6 – VDate e 7 – VDate Estado Civil Estado civil do candidato Sim N/A Telefone Telefone residencial ou recado do candidato Não 16 – VNumber Celular Telefone Celular do candidato Sim 17 – VNumber E-mail E-mail do candidato. Esse campo será o login na aplicação Sim 10 – VText Website Website (URL) preferido do candidato Não N/A CEP  CEP da residencia do candidato. Campo importante para geo-localização Sim 11 – VNumber; 
+Após incluído o CEP, preencher os campos abaixo automaticamente: Endereço, Bairro, Cidade, Estado e Pais 
+Endereço Endereço da residencial do candidato. Dados devem retornar automaticamente via webservice atraves do CEP 
+Sim N/A 
+Numero Número residencial do candidato Sim N/A Complemento Complemente residencial do candidato Nao N/A Bairro Bairro da residencia do candidato. Dados devem retornar automaticamente via webservice atraves do CEP Sim N/A Cidade Cidade residencial do candidato. Dados devem retornar automaticamente via webservice atraves do CEP Sim N/A Estado Estado do candidato. Dados devem retornar automaticamente via webservice atraves do CEP Sim N/A Pais Pais do candidato. Esse campo será preenchido pelo retorno do Webservice feito através do campo CEP Sim N/A PCD Flag que indica se o candidato tem alguma deficiencia. Se sim deve-se informar qual deficiencia no campo ao lado Sim 8 – VCheck 
+ 
+ 
+ 
+ 
+ 
+  
+Formação Acadêmica 
+ 
+ 
+Campo Descrição Obrigatoriedade Validação Instituição Informe a instutuição onde fez seu curso Sim / Não N/A Grau de Escolaridade Escolha uma opção de escolaridade Sim / Não N/A Curso Informe o curso realizado Sim / Não N/A Data de Conclusão Informe a data de conclusão do curso Sim / Não 5 – VDate, 6 – VDate Cursando Flag que indica se o curso ainda está em andamento Sim / Não 8 – VCheck Descrição Descreva informações relevantes ao curso realizado Não 12 – VText 
+ 
+Regras:  Os itens acima que estão como obrigatoriedade Sim/Não, são obrigatórios caso o candidato possua alguma formação acadêmica. O candidato pode inseri quantas formações acadêmicas possuir, e a cada inserção, a formação acadêmica irá ser listada logo abaixo do cadastro. 
+ 
+Lista: 
+ 
+ 
+Opções:  Para cada formação adicionada na lista, o candidato terá 2 opções, “Editar” ou “Excluir”, vide tabela abaixo: 
+ 
+ 
+“Editar”. Quando o candidato clicar em editar, todas as informações devem ser carregadas nos campos acima, para que o candidato possa efetuar o UPDATE 
+ “Excluir”. Quando o candidato clicar em excluir, mostrar uma mensagem dizendo se deseja realmente excluir o registro, caso clique em Sim, excluir o registro (DELETE), caso contrário, não fazer nada. 
+ 
+ 
+ 
+Experiência Profissional 
+ 
+
+ 
+ 
+Campo Descrição Obrigatoriedade Validação Empresa Nome da empresa Sim / Não N/A Localidade Localidade onde se encontra a empresa Sim / Não N/A Segmento Segmentação da Empresa Sim / Não 14 – VText Cargo Cargo exercida na empresa Sim / Não N/A Data Inicio Data inicio na empresa Sim / Não 5 – VDate , 6 – VDate Data Fim Data Termino na empresa Sim / Não 5 – VDate , 6 – VDate Cargo Atual Flag que indica se o emprego atual Sim / Não 8 – VCheck Atividades Atividades exercidas Sim / Não N/A WebSite da Empresa URL da empresa Sim / Não N/A Habilidades Habilidades exercidas na empresa Sim / Não 14 – VText 
+ 
+ 
+Regras:  • Os itens acima que estão como obrigatoriedade Sim/Não, são obrigatórios caso o candidato preencha alguma informação sobre sua experiência profissional. O candidato pode inseri quantas experiências profissionais possuir, e a cada inserção, o cargo irá ser listada logo abaixo do cadastro. • Para o campo de “Habilidades” criar a seguinte procedimento: o Criar tabela de tempo de experiência por Habilidade (Ferramentas), onde serão gravados os seguintes dados:  ID (Sequence);  ID do Candidato;  ID da Experiência profissional;  ID da Habilidade;  ID da Classificação. 
+ 
+o Criar uma tabela de parâmetro de classificação por ano de experiência, conforme abaixo: 
+ 
+Tabela de Classificação de Habilidades 
+ 
+Descrição Tempo 
+Faixa 1 0 (zero) Faixa 2 > 0 e <=2 Faixa 3 > 2 e <=4 Faixa 4 > 4 e <=6 Faixa 5 > 6 
+ 
+o Contar o tempo de experiência de cada Habilidade de acordo com o tempo de trabalho, ex:  Habilidade: SQL Server  Início do trabalho:  01/01/2004  Fim do trabalho: 31/01/2006  Tempo de experiência: 2 anos e 1 mês  Então, conforme a tabela acima de classificação, o candidato seria classificado como Pleno. Essas informações serão gravadas na “tabela de tempo de experiência por Habilidade”. O processo terá que ser executado todos os dias no período noturno para que no outro dia, a tabela esteja carregada para poder ser utilizada na pesquisa de candidatos e ser utilizada na parte de aderência do candidato à vaga. Como esta tabela ficará muito grande, podemos utilizar arquivos JSON para facilitar na pesquisa, mas isso fica à critério do desenvolvedor para ver a melhor opção e mais performática.  
+ 
+Obs.: Essa tabela será utilizada na pesquisa de candidatos do módulo de Empresas/HeadHunters, como referência a parte de aderência do candidato à vaga. 
+ 
+ 
+Lista: 
+ 
+ 
+ 
+Opções:  Para cada experiência adicionada na lista, o candidato terá 2 opções, “Editar” ou “Excluir”, vide tabela abaixo: 
+ 
+ 
+“Editar”. Quando o candidato clicar em editar, todas as informações devem ser carregadas nos campos acima, para que o candidato possa efetuar o UPDATE 
+ “Excluir”. Quando o candidato clicar em excluir, mostrar uma mensagem dizendo se deseja realmente excluir o registro, caso clique em Sim, excluir o registro (DELETE), caso contrário, não fazer nada. 
+ 
+  
+Certificações 
+ 
+ 
+ 
+Campo Decrição Obrigatoriedade Validação Instituição  Nome da Instituição Sim / Não N/A Certificado Nome do certificado Sim / Não N/A Número da Licença Número da Licença do certificado Sim / Não N/A Data de Conclusão Data de conclusão do certificado Sim / Não 5 – VDate, 6 – VDate URL do Certificado URL do certificado Sim / Não N/A Descrição Descrição e/ ou comentário sobre o certificado Não 12 – VText 
+ 
+Regras:  Os itens acima que estão como obrigatoriedade Sim/Não, são obrigatórios caso o candidato preencha alguma informação sobre o certificado. O candidato pode inseri quantos certificados possuir, e a cada inserção, o certificado irá ser listado logo abaixo do cadastro. 
+ 
+Lista: 
+ 
+ 
+ 
+Opções:  Para cada certificado adicionado na lista, o candidato terá 2 opções, “Editar” ou “Excluir”, vide tabela abaixo: 
+ 
+ 
+“Editar”. Quando o candidato clicar em editar, todas as informações devem ser carregadas nos campos acima, para que o candidato possa efetuar o UPDATE. 
+ “Excluir”. Quando o candidato clicar em excluir, mostrar uma mensagem dizendo se deseja realmente excluir o registro, caso clique em Sim, excluir o registro (DELETE), caso contrário, não fazer nada. 
+ 
+ 
+Cursos Extra Curriculares 
+ 
+ 
+ 
+Campo Descrição Obrigatoriedade Validação Instituição  Nome da Instituição Sim / Não N/A Curso Nome do curso Sim / Não N/A Total de horas Total de horas cursada Sim / Não N/A Data de Conclusão Data de conclusão do certificado Sim / Não 5 – VDate, 6 – VDate Descrição Descrição e/ ou comentário sobre o certificado Não 12 – VText 
+ 
+Regras:  Os itens acima que estão como obrigatoriedade Sim/Não, são obrigatórios caso o candidato preencha alguma informação sobre o curso. O candidato pode inseri quantos cursos possuir, e a cada inserção, o curso irá ser listado logo abaixo do cadastro. 
+ 
+Lista: 
+ 
+ 
+Opções:  Para cada curso adicionado na lista, o candidato terá 2 opções, “Editar” ou “Excluir”, vide tabela abaixo: 
+ 
+ 
+“Editar”. Quando o candidato clicar em editar, todas as informações devem ser carregadas nos campos acima, para que o candidato possa efetuar o UPDATE. 
+ “Excluir”. Quando o candidato clicar em excluir, mostrar uma mensagem dizendo se deseja realmente excluir o registro, caso clique em Sim, excluir o registro (DELETE), caso contrário, não fazer nada. 
+ 
+ 
+Outras Informações 
+ 
+A aba de Outras Informações, é dividida em Subcategorias, sendo elas, Resumo Profissional, Habilidades Gerais, Idiomas, Informações sobre expectativa para seu próximo trabalho, Trabalhos Voluntários e Sobre Você. 
+ 
+Resumo profissional 
+ 
+ 
+Este campo será apresentado como perfil do candidato para as Empresas/HeadHunters. Este será o cartão de visitas,  
+ 
+Regras: • 13 – VText 
+ 
+ 
+Habilidades Gerais 
+ 
+ 
+Neste campo serão informadas todas as ferramentas que o candidato possui conhecimento, seja acadêmico ou profissional. 
+ 
+Regras: • 14 - VText 
+ 
+Idiomas 
+ 
+ 
+ 
+Campo Descrição Obrigatoriedade Validação Idioma  Idioma Sim / Não N/A Nível Nível de aprendizagem do Idioma Sim / Não N/A 
+ 
+Regras:  Os itens acima que estão como obrigatoriedade Sim/Não, são obrigatórios caso o candidato preencha alguma informação sobre o idioma. O candidato pode inseri quantos idiomas possuir conhecimento, e a cada inserção, o idioma irá ser listado logo abaixo do cadastro. 
+ 
+Lista: 
+
+ 
+ 
+Opções:  Para cada idioma adicionado na lista, o candidato terá 2 opções, “Editar” ou “Excluir”, vide tabela abaixo: 
+ 
+ 
+“Editar”. Quando o candidato clicar em editar, todas as informações devem ser carregadas nos campos acima, para que o candidato possa efetuar o UPDATE. 
+ “Excluir”. Quando o candidato clicar em excluir, mostrar uma mensagem dizendo se deseja realmente excluir o registro, caso clique em Sim, excluir o registro (DELETE), caso contrário, não fazer nada. 
+ 
+ 
+Regras: • Forçar a inserção de pelo menos um idioma, sendo o idioma nativo do candidato. 
+ 
+ 
+Informações sobre expectativa para seu próximo trabalho 
+ 
+ 
+ 
+Regras: • O campo Pretensão Salarial deverá receber apenas valores inteiros, como por exemplo, 10.000,00 • Não será necessário inserir os centavos, pois existe em tela um “input-group-addon” de centavos “,00” 
+ 
+<span class="input-group-addon">R$</span> <input type="text" class="form-control" placeholder="Informe sua pretensão salarial"> <span class="input-group-addon">.00</span>   
+Trabalhos Voluntários 
+ 
+ 
+ 
+Campo Descrição Obrigatoriedade Validação Organização  Nome da Instituição que presta os serviços Sim / Não  Causas Causa em que a organização atua Sim / Não  Cargo Cargo que você ocupa na organização Sim / Não  Início Data de início do projeto Sim / Não 5–VDate, 6–VDate Fim Data de fim do projeto Sim / Não 5–VDate, 6–VDate, 15–VDate Cargo Atual Flag que indica se é o seu cargo atual Sim / Não 8 – VCheck 
+ 
+Regras:  Os itens acima que estão como obrigatoriedade Sim/Não, são obrigatórios caso o candidato preencha alguma informação sobre o trabalho voluntário. O candidato pode inseri quantos trabalhos voluntários participou, e a cada inserção, as informações serão listadas logo abaixo do cadastro. 
+ 
+Lista: 
+ 
+ 
+Opções:  Para cada trabalho voluntário adicionado na lista, o candidato terá 2 opções, “Editar” ou “Excluir”, vide tabela abaixo: 
+ 
+ 
+“Editar”. Quando o candidato clicar em editar, todas as informações devem ser carregadas nos campos acima, para que o candidato possa efetuar o UPDATE. 
+ “Excluir”. Quando o candidato clicar em excluir, mostrar uma mensagem dizendo se deseja realmente excluir o registro, caso clique em Sim, excluir o registro (DELETE), caso contrário, não fazer nada. 
+ 
+ 
+  
+Sobre você 
+ 
+ 
+ 
+Neste campo, o candidato irá descrever os seus hobbys, suas diversões, o que gosta de fazer para relaxar e se divertir. Informações da sua vida, sua família, filhos, etc. Isto também será apresentado para as Empresas/HeadHunters. 
+ 
+Regras: • 13 – VText 
+ 
+ 
+ 
+ 
+No Perfil Online, o candidato irá gravar um vídeo no Youtube com uma breve descrição do seu perfil profissional e pessoal. Após isso o usuário irá copiar a URL do vídeo e colar neste campo. 
+ 
+Regras: 
+ 
+• Efetuar o Replace da palavra "watch?v=" por "embed/", conforme exemplo abaixo: De  https://www.youtube.com/watch?v=Gdxty2l6z2o Para  https://www.youtube.com/embed/Gdxty2l6z2o              
+ 
+ 
+ 
+ 
+    
+ 
+Agenda Agenda Agenda Agenda   
+ 
+ 
+A agenda tem como finalidade, manter organizado os compromissos que alguma Empresa/Headhunter venha a ter com o candidato.  
+ 
+ 
+ 
+Regras: • O candidato não poderá criar nenhum evento na agenda; • O candidato deverá ter a opção de cancelar (excluir) um evento informando o motivo em um Textbox. Mínimo de 20 caracteres a serem informados; • Emitir alerta de compromisso, 1 dia antes. Esse alerta será emitido conforme exemplo abaixo:             <li>               <a href="calendar.html">                 <i class="fa fa-calendar"></i> <span>Agenda</span>                 <small class="label pull-right bg-red">3</small>               </a>             </li> • Após 1 dia da data do evento, excluir automaticamente o evento da agenda do Candidato. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Caixa de Entrada Caixa de Entrada Caixa de Entrada Caixa de Entrada   
+ 
+ 
+A caixa de entrada será onde as Empresas/HeadHunters irão se comunicar com os Candidatos caso queira enviar-lhe algum e-mail, porém não será permitido enviar e-mails externos, apenas pela aplicação. A SUMIFIT não irá disponibilizar para o candidato e para as empresas/headhuntes um e-mail tipo seunome@sumifit.com 
+ 
+Essa tecnologia terá apenas a funcionalidade de uso interno da aplicação, ou seja, um E-mail interno, simulando uma Intranet.  
+ 
+ 
+ 
+Regras: • A Caixa de entrada, será somente inbox da aplicação, não haverá a possibilidade de enviar e-mails para provedores; • Excluir o botão de criar e-mails. O candidato não poderá criar e-mails, ele somente poderá responder os emails recebidos das Empresas/HeadHunters; • Ao responder o e-mail da Empresas/HeadHunters, o candidato poderá anexar documentos no mesmo; • O limite máximo para documentos será de 5MB; • A aplicação deverá controlar o tamanho dos arquivos e informar o candidato, caso o tamanho seja excedido. • O candidato também poderá excluir os e-mails se desejar. • Caso o candidato inicie a resposta do e-mail mas não termine a mesma, a aplicação deverá salvar a mensagem como rascunho. Possibilitando assim que o candidato possa enviá-la posteriormente. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Avaliação Técnica Avaliação Técnica Avaliação Técnica Avaliação Técnica   
+ 
+ 
+
+ 
+ 
+Campo Descrição Enviado por Nome da empresa que enviou a Avaliação Técnica Nome da Avaliação Técnica Nome da Avaliação Técnica Data de Envio Data de Envio da Avaliação Técnica Data de Expiração Data de Expiração da Avaliação Técnica Status Status – Pendente, Expirado, Recusado ou Concluído. 
+ 
+Opções:  Para cada avaliação técnica do candidato, haverá as seguintes opções, “Iniciar Avaliação Técnica” ou “Recusar Avaliação Técnica” e “Visualizar Resultado”, vide tabela abaixo: 
+ 
+ 
+Ao clicar em “Iniciar Avaliação Técnica”, a avaliação técnica será iniciada. 
+ 
+Ao clicar em “Recusar Avaliação Técnica”, será exibido um “form modal” onde o candidato devreá justificar o motivo da recusa. 
+ Ao clicar em “Visualizar Resultado”, será exibido um form modal com o resultado do teste. 
+ 
+As avaliações técnicas serão elaboradas exclusivamente pelas Empresas/HeadHunters e serão disponibilizadas para os candidatos pré-selecionados. Os candidatos não poderão criar avaliações técnicas. 
+ 
+Regras: 
+• O conteúdo da avaliação técnica é de responsabilidade da Empresa/HeadHunter; • Caso o candidato não queira fazer a avaliação, o mesmo poderá recusar a mesma informando o motivo pelo qual não deseja fazer o teste em um “Form Modal”. Neste momento o status da avaliação deverá ser alterado para “3 - Recusado”. • As avaliações técnicas serão compostas por perguntas de múltiplas escolhas.  • Cada pergunta deverá conter 5 alternativas. • Haverá perguntas que poderão ter mais de uma alternativa correta. • Para cada pergunta haverá um tempo para que a mesma seja respondida, esse tempo será determinado pela Empresa/HeadHunter. • A Empresa/HeadHunter deverá fornecer uma data de expiração, tal regra é feita para que o candidato tenha um determinado tempo para “fazer”. Ao termino desta data (Data de Expiração), se nenhuma ação for feita, o candidato não poderá mais efetuar a avaliação técnica e a aplicação irá atualizar o Status de “1 - Pendente” para “2 - Expirado”. • Uma vez iniciada a avaliação: o A mesma não poderá ser feita novamente; o Travar a página e não deixar o candidato voltar para a página anterior; o Ao termino do tempo de cada pergunta, passar automaticamente para a próxima questão. • Após o candidato terminar a avaliação técnica, será exibido o resultado em tela e esse mesmo resultado será encaminhado para a Empresa/HeadHunter responsável, e o Status será alterado para “4 - Concluído”. 
+ 
+ 
+Tabela de Status 
+• 1 – Pendente; • 2 – Expirado; • 3 – Recusado;  • 4 – Concluído; • 5 – Cancelado. 
+ 
+ 
+Resultado da Avaliação Técnica 
+ 
+ 
+ 
+Obs.: Abaixo segue arquivo Excel com o modelo de dados a ser implementado 
+ 
+C:\Users\rogi\ Desktop\Projetos\Projeto RH\Hunters_Docs\Avaliacao_Tecnica.xlsx
+ 
+ 
+ 
+ 
+    
+ 
+Pesquisa de Vagas Pesquisa de Vagas Pesquisa de Vagas Pesquisa de Vagas   
+ 
+ 
+O candidato poderá efetuar a pesquisa de vagas cadastradas no sistema a qualquer momento. Foram disponibilizados alguns filtros para que a pesquisa seja mais refinada, sendo os mesmos “opcionais”. 
+ 
+ 
+ 
+Filtro Descrição Obrigatoriedade Empresa Nome da empresa que cadastrou a vaga Não Data da Vaga - De Data de cadastramento da vaga Não Data da Vaga - Até Data de termino do cadastramento da vaga Não Data do Projeto - De Data inicial do projeto Não Data do Projeto - Até Data final do projeto Não Cargos Cargo da vaga Não Local de Trabalho Local de trabalho da vaga Não Palavra Chave Pesquisar por palavra-chave caso exista Não Projeto por tempo indeterminado Selecione SIM, caso queira projetos indeterminado Não Projeto é prorrogável Selecione SIM, caso deseje projeto prorrogável Não Vagas para PCD Selecione SIM, caso queira vaga para PCD Não Horário é alternativo Selecione SIM, caso queira vaga com horarios alternativos Não Oportunidade HomeOffice Selecione SIM, caso queira oportunidade HOME OFFICE Não 
+ 
+Após a seleção dos filtros e clicar no botão “Filtrar”,,as vagas serão apresentadas no painel ao lado, conforme imagem abaixo. 
+ 
+ 
+
+ 
+ 
+Regras: 
+ 
+Inicialmente serão apresentados os seguintes dados por vaga, referenciados no cadastro de vagas: • Nome da Empresa • Vaga • Local de Trabalho • Requisitos Obrigatórios • Requisitos Desejáveis • Requisitos Diferenciais • Atividades à Serem Exercidas • Mais informações da vaga 
+ 
+Ao clicar em “Mais informações da vaga”, serão apresentados os seguintes itens: 
+ 
+• Início do Projeto • Fim do Projeto • Projeto por tempo determinado? • Projeto é Prorrogável? 
+• Vaga para PCD? (Deficiente Físico) • O Horário é Alternativo? • Oportunidade Home Office? • Benefícios • Forma de Contratação • Faixa Salarial • Grau de Escolaridade 
+ 
+ 
+ 
+ 
+ 
+ 
+Candidatar-se 
+• Caso a vaga seja de interesse do candidato, o candidato deverá clicar em “Candidatar-se”. • Após isso, a aplicação deverá enviar para a Empresa/Headhunters responsável pela oportunidade uma solicitação do candidato via “Inbox” interno, dizendo que gostaria de poder participar do processo seletivo.  
+• Neste e-mail, deverá haver 2 opções, uma para a Empresa/Headhunters incluir o candidato no processo seletivo e outra para excluir o candidato do processo seletivo. • Após a confirmação de umas dessas 2 opções, o e-mail deverá ser apagado automaticamente e se a possibilidade de recuperação do mesmo. • Também após a confirmação de uma dessas 2 opções, caso o candidato seja aprovado a participar, enviar um e-mail para o candidato informado que ele foi aprovado no processo seletivo, caso não seja aprovado, enviar também um e-mail dizendo que ele não foi aprovado. • Os padrões desses e-mails devem estar em uma tabela de parâmetros, para que seja de fácil manutenção. •  Os layouts dos mesmos serão definidos no decorrer do desenvolvimento do projeto. 
+ 
+  
+Tabela de Validações 
+ 
+Chave Decrição Validação 01 – VText Campo do tipo Text Mínimo de 15 caracteres 02 – VText Campo do tipo Text Executar o LTRIM e RTRIM antes de gravar. 02 – VText Campo do tipo Text Incluir contador de caracteres 03 – VNumer Campo do tipo Numérico Inserir somente números 04 – VDate Campo de tipo Data Verificar se é uma data válida; 05 – VDate Campo de tipo Data Não pode ser maior que a data atual; 06 – VDate Campo de tipo Data A data deve ter no mínimo 14 anos de diferença da data atual. 07 – VDate Campo do tipo Data A data não deve ser ano bissexto. 08 – VCheck  Campo do tipo Checkbox Gravar no banco de dados 0 para False e 1 para True 09 – VNumber Campo do tipo Numérico Incluir validação de CPF 10 – VText Campo do tipo Texto Incluir validação de E-mail 11 – VNumber Campo do tipo Numérico Incluir validação de CEP 12 – VText Campo do tipo Texto Inserir no máximo 800 caracteres. Colocar contador regressivo de caracteres no lado direito e inferior do campo Text 13 – VText Campo do tipo Texto Inserir no máximo 1000 caracteres. Colocar contador regressivo de caracteres no lado direito e inferior do campo Text 14 – VText Campo do tipo Texto Inseri a função “Select2”, conforme o layout AdminLTE.          //Initialize Select2 Elements         $(".select2").select2(); 15 – VDate Campo do tipo Data A data fim não pode ser igual ou menor que a data de início. 16 – VNumber Campo do tipo Numérico Caso preenchido, deve-se preencher todos os dígitos 17 – VNumber Campo do tipo Numérico Deve-se preencher todos os dígitos 
